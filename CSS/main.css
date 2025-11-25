@@ -1,0 +1,70 @@
+
+body {
+    background: linear-gradient(to bottom, white, rgb(133, 58, 145));
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+
+}
+    
+.div1 {
+    background-color: rgb(133, 58, 145);
+    grid-column: span 5 / span 5;
+}
+
+.div2 {
+    grid-column: span 5 / span 5;
+    grid-column-start: 1;
+    grid-row-start: 5;
+}
+
+.div3 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 2;
+}
+
+.div4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 1;
+    grid-row-start: 2;
+}
+.button{
+    background-color: grey;
+    border-radius: 5px;
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+    justify-self: end;
+}
+.boton{
+    text-decoration: none;
+    color: white;
+}
+.inicio{
+    display: block;
+    margin-left: 50%;
+    margin-right: 50%;
+    justify-self: center;
+}
+.logo {
+    width: 40px;
+    height: 40px;
+}
+.boton{
+    text-decoration: none;
+    color: white;
+
+}
+.boton1{
+    background-color: rgb(4, 0, 0);
+    border-radius: 5px;
+}
+.textogris{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 5px;
+}

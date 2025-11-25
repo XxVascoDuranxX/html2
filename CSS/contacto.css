@@ -1,0 +1,101 @@
+    .logo{
+        width: 40px;
+        height: auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background-color: rgba(133, 58, 145, 1);
+      padding: 20px;
+      border-radius: 12px;
+      color: white;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #ffffff, rgba(120, 88, 125, 1));
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 15px;
+      margin-top: 40px;
+      padding: 20px;
+      background-color: #f1f1f1;
+      border-radius: 12px;
+    }
+    .textogris  {
+      text-decoration: none;
+      color: #545353;
+      padding: 5px;
+    }
+    form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 40px auto;
+    }
+
+    fieldset {
+    border: none;
+    }
+
+    label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="email"],
+    input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: 'Poppins', sans-serif;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+    background-color: rgba(133, 58, 145, 1);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    }
+    .contenedor-contacto {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    align-items: flex-start;
+    }
+
+    .icono-contacto {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    }
+
+    .formulario  {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    .texto-contacto {
+    flex: 2;
+    min-width: 300px;
+    }
+

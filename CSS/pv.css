@@ -1,0 +1,77 @@
+    header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background-color: rgba(133, 58, 145, 1);
+      padding: 20px;
+      border-radius: 12px;
+      color: white;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #ffffff, rgba(120, 88, 125, 1));
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    .logo{
+        width: 40px;
+        height: auto;
+    }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 15px;
+      margin-top: 40px;
+      padding: 20px;
+      background-color: #f1f1f1;
+      border-radius: 12px;
+    }
+    .textogris  {
+      text-decoration: none;
+      color: #545353;
+      padding: 5px;
+    }
+    .fotillo {
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+    .mipadre {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 50px;
+    }
+    .titulo {
+      font-size: 16px;
+      font-weight: bold;
+      color: #853A91;
+    }
+    .descripcion {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #555;
+    }
+    .boton button {
+      background-color: rgb(207, 158, 211);
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 10px;
+    }
+    .izq{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .der {
+        flex: 2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    

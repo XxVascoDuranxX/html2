@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/contacto.css">
+</head>
+<body>
+  <header>
+    <img src="Imagenes/Logo.png" alt="logo_vidas_libres" class="logo">
+    <h1>Contacto y participación</h1>
+  </header>
+
+
+
+  <div class="contenedor-contacto">
+    <div class="formulario">
+        <form action="Formularios/resultado_contacto.php" method="post">
+            <fieldset>
+            <label for="Nombre">Nombre y Apellidos</label>
+            <input type="text" name="Nombre" id="Nombre">
+
+            <label for="edad">Fecha de nacimiento</label>
+            <input type="date" name="edad" id="edad">
+
+            <label for="email">Correo de contacto</label>
+            <input type="email" name="email" id="email">
+
+            <label for="telefono">Teléfono de contacto</label>
+            <input type="tel" name="telefono" id="telefono" pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}">
+
+            <input type="submit" value="Guardar Cambios">
+            <input type="reset" value="Borrar todo">
+            </fieldset>
+        </form>
+    </div>
+    <div class="texto-contacto">
+      <p>Vidas Libres nació como respuesta a la necesidad detectada por un grupo mixto de profesionales, supervivientes y entidades sociales que observaban una dispersión de recursos y una falta de acceso claro para las personas en riesgo. Motivadas por la urgencia de ofrecer información fiable, acompañamiento inmediato y herramientas de prevención, las impulsoras decidieron crear una plataforma accesible y centrada en la experiencia de las personas afectadas: un lugar donde informar, orientar y conectar con servicios sin estigma.</p>
+      <p>El proyecto se financia mediante una mezcla de subvenciones públicas y convenios con administraciones locales, aportaciones de fundaciones y ONG aliadas, microdonaciones ciudadanas y campañas de crowdfunding; además, mantiene transparencia en la gestión y acuerdos de colaboración con servicios de salud, centros educativos y cuerpos de seguridad para garantizar derivaciones seguras.</p>
+      <p>Funciona gracias a un equipo pequeño de coordinación profesional y una red amplia de voluntariado formador, traductores y asesores legales que aportan experiencia y visibilidad. Vidas Libres pone especial énfasis en la prevención educativa, la protección digital y la inclusión de voces diversas, y se compromete a revisar periódicamente sus protocolos para mejorar la accesibilidad, la seguridad y el impacto social.</p>
+      <p><strong>Vidas Libres,</strong> Antecedentes del proyecto</p>
+    </div>
+  </div>
+
+  <footer>
+    <img src="Imagenes/Logo.png" alt="logo_vidas_libres" class="logo">
+    <a href="index.html" class="textogris">Inicio</a>
+    <a href="noticias.html" class="textogris">Noticias</a>
+    <a href="que_es_la_viogen.html" class="textogris">Viogen</a>
+    <a href="educacion.html" class="textogris">Educación y Prevención</a>
+    <a href="pide_ayuda.html" class="textogris">Pide ayuda</a>
+    <a href="contacto.html" class="textogris">Contacto y participación</a>
+    <a href="puntos_violeta.html" class="textogris">Iniciativas y puntos violeta</a>
+    <a href="testimonio.html" class="textogris">Testimonios y experiencias</a>
+    <a href="https://x.com/?lang=es"><img src="Imagenes/logo instagram.webp" alt="instagram" class="logo"></a>
+    <a href="https://es.linkedin.com/"><img src="Imagenes/logo linkedin.webp" alt="linkedin" class="logo"></a>
+    <a href="https://www.instagram.com/"><img src="Imagenes/logo x.webp" alt="x" class="logo"></a>
+  </footer>
+</body>
+</html>
